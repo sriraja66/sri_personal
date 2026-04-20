@@ -1,0 +1,81 @@
+header{
+    display: flex;
+}
+
+.header-section{
+    background-color: darkblue;
+    color: white;
+    padding-right:10%; 
+    padding-bottom: 1%;
+    text-align: center;
+}
+.header-section h5{
+    margin-left: 70px;
+}
+
+.menu-section{
+    background-color: red;
+    color: white;
+    padding-right: 90%; 
+}
+.menu-section h5{
+    margin-left: 400px;
+}
+.hero-section{
+
+    background-color: lightblue;
+    color: white;
+    text-align: center;
+    padding-bottom: 20%;
+}
+section{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: 1fr 1fr ;
+}
+.main-section{
+    background-color: darkblue;
+    padding-bottom: 20%;
+    text-align: center;
+    grid-column: 1/4;
+    grid-row: 1/3;
+}
+.empty-section{
+    background-color: green;
+    grid-row: 1/3;
+    text-align: center;
+    
+}
+.image-section{
+    background-color: yellow;
+    color: red;
+    text-align: center;
+
+}
+.extra{
+    grid-column-start: 5;
+    grid-row-start: 2;
+    background-color: pink;
+    text-align: center;
+
+}
+footer{
+    background-color: black;
+    padding: 100px;
+    color: white;
+    text-align: center;
+}
+/* .main-section{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+     padding-right: 30%;
+     text-align: center;
+     padding-bottom: 10%;
+     display: inline-flex;
+}
+.empty-section{
+    background-color: green;
+    margin-left: 490px;
+    
+} */

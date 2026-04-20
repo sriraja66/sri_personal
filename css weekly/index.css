@@ -1,0 +1,495 @@
+.navbar{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: 500px;
+}
+.navbar a {
+  color: rgb(255, 170, 252);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+.navbar a:hover {
+  transform: scale(1.5);
+}
+button{
+    border-radius: 100px;
+    background-color: orchid;
+    border: none;
+    width: 100px;
+    height: 50px;
+    font-weight: bold;
+}
+.container-1{
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.box-1{
+    padding-left: 30px;
+}
+.box-1 h3{
+    color: blueviolet;
+    font-size: 15px;
+    font-style: italic;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.box-1 h1{
+    font-size: 70px;
+}
+.box-3{
+    padding: 50px;
+}
+.box-3 h1{
+    font-size: 50px;
+    color: darkorchid;
+}
+.box-1 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box-3 p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-4 .block-5 .block-6 pre{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container-2{
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    background-color: azure;
+    padding-left: 50px;
+}
+.block img{
+    border-radius: 100px;
+}
+.block-4 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-5 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-6 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container-3{
+    padding-top: 50px   ;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.container-3 .box-2{
+    padding: 100px;
+}
+.container-3  .box-2 h3{
+    padding: 20px;
+    color: darkorchid;
+}
+.container-4{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    background-color: azure;
+    margin-top: 40px;
+    margin-top: 50px;
+}
+.container-4 img{
+    border-radius: 100px;
+}
+.container-4 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.skill {
+    margin-bottom: 25px;
+}
+.skill-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #F3AAFC, #F58EF9);
+    width: 0;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+.container-4 h6{
+    color: tan;
+    font-size: 20px;
+    margin-top: 30px;
+}
+.container-5{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color: azure;
+}
+.container-5 .our-1{
+    padding-left: 150px;
+}
+.container-5 h3{
+    color: mediumorchid;
+}
+.container-5 h1{
+    font-size: 60px;
+    color: cornflowerblue;
+}
+.container-6{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    padding: 50px;
+    text-align: center;
+}
+.container-6 .grid-1{
+    background-color: aliceblue;
+}
+.grd-1{
+    margin-top: 20px;
+}
+.container-6 .grid-2{
+    background-color: azure;
+}
+.container-6 .grid-3{
+    background-color: whitesmoke;
+}
+.container-6 h2{
+    font-size:15px;
+    color: #F58EF9;
+}
+.container-6 p{
+    text-align: center;
+    padding: 40px;
+    font-style: italic;
+    font-size: 16px;
+}
+.container-6 ul li{
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container-7{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 30px;
+    border-radius:30px ;
+}
+.container-7  h2{
+    color: darkblue;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.container-7  h3{
+    color: black;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.container-7  h4{
+    color:orchid;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.container-7 img{
+    border-radius: 30px;
+    padding: 20px;
+}
+.container-7 .image-1{
+    background-color: azure;
+}
+.container-7 .image-2{
+    background-color: whitesmoke;
+}
+.container-7 .image-3{
+    background-color: floralwhite;
+}
+.container-7 .image-1{
+    background-color: aliceblue;
+}
+
+.container-8{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    text-align: left;
+    padding: 20px;
+    border: solid 3px;
+}
+.container-9{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 100px;
+    gap: 200px;
+    background-color: aliceblue;
+}
+.container-10{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 50px;
+    background-color: darkblue;
+    color: white;
+}
+.container-10 img{
+    border-radius: 100px;
+    background-color: darkblue;
+}.navbar{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: 500px;
+}
+.navbar a {
+  color: orchid;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+.navbar a:hover {
+  transform: scale(1.5);
+}
+button{
+    border-radius: 100px;
+    background-color: orchid;
+    border: none;
+    width: 100px;
+    height: 50px;
+    font-weight: bold;
+}
+.container-1{
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.box-1{
+    padding-left: 30px;
+}
+.box-1 h3{
+    color: rgb(83, 43, 226);
+    font-size: 15px;
+    font-style: italic;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.box-1 h1{
+    font-size: 70px;
+}
+.box-3{
+    padding: 50px;
+}
+.box-3 h1{
+    font-size: 50px;
+    color: darkorchid;
+}
+.box-1 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box-3 p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-4 .block-5 .block-6 pre{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container-2{
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    background-color: azure;
+    padding-left: 50px;
+}
+.block img{
+    border-radius: 100px;
+}
+.block-4 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-5 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.block-6 pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container-3{
+    padding-top: 50px   ;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.container-3 .box-2{
+    padding: 100px;
+}
+.container-3  .box-2 h3{
+    padding: 20px;
+    color: rgb(204, 50, 81);
+}
+.container-4{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    background-color: azure;
+    margin-top: 40px;
+    margin-top: 50px;
+}
+.container-4 img{
+    border-radius: 100px;
+}
+.container-4 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+.skill-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #F3AAFC, #F58EF9);
+    width: 0;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+.container-4 h6{
+    color: tan;
+    font-size: 20px;
+    margin-top: 30px;
+}
+.container-5{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color: azure;
+}
+.container-5 .our-1{
+    padding-left: 150px;
+}
+.container-5 h3{
+    color: mediumorchid;
+}
+.container-5 h1{
+    font-size: 60px;
+    color: cornflowerblue;
+}
+.container-6{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    padding: 50px;
+    text-align: center;
+}
+.container-6 .grid-1{
+    background-color: aliceblue;
+}
+.grd-1{
+    margin-top: 20px;
+}
+.container-6 .grid-2{
+    background-color: azure;
+}
+.container-6 .grid-3{
+    background-color: whitesmoke;
+}
+.container-6 h2{
+    font-size:15px;
+    color: #F58EF9;
+}
+.container-6 p{
+    text-align: center;
+    padding: 40px;
+    font-style: italic;
+    font-size: 16px;
+}
+.container-6 ul li{
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container-7{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 30px;
+    border-radius:30px ;
+}
+.container-7  h2{
+    color: rgb(0, 139, 42);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.container-7  h3{
+    color: black;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.container-7  h4{
+    color:orchid;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.container-7 img{
+    border-radius: 30px;
+    padding: 20px;
+}
+.container-7 .image-1{
+    background-color: azure;
+}
+.container-7 .image-2{
+    background-color: whitesmoke;
+}
+.container-7 .image-3{
+    background-color: floralwhite;
+}
+.container-7 .image-1{
+    background-color: aliceblue;
+}
+.container-8{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    text-align: left;
+    padding: 20px;
+    border: solid 3px;
+}
+.container-9{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 100px;
+    gap: 200px;
+    background-color: aliceblue;
+}
+.container-10{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 50px;
+    background-color: darkblue;
+    color: white;
+}
+.container-10 img{
+    border-radius: 100px;
+    background-color: darkblue;
+}

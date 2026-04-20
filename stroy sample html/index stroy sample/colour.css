@@ -1,0 +1,35 @@
+body{
+    margin: 150px;
+}
+h1{
+     font-family: 'Coiny', cursive;
+  font-size: 32px;
+  color: green;
+}
+h1:hover{
+   font-size: 30px;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 30px;
+      text-align: center;
+     display: flex;
+    }
+h1::before{
+    content: url("laugh.gif");
+    display: block;
+    width: 100px;
+    height: auto;
+}
+div p{
+    color: brown;
+    font-size: 18px;
+}
+ul{
+    border: 8px double red;
+    padding: 20px;
+    width: 175px;
+    list-style-position: inside;
+    padding-left: 50px;
+}
+

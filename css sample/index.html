@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate - Pet Adoption</title>
+  <link rel="stylesheet" href="/css/donate.css">
+  <style>
+    /* Home Button */
+    .home-btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-decoration: none;
+      color: white;
+      background: #2e7d32;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .home-btn:hover {
+      background: #1b5e20;
+      transform: scale(1.05);
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #f1f8e9;
+      border-bottom: 2px solid #c8e6c9;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      color: #2e7d32;
+    }
+
+    header p {
+      color: #555;
+    }
+
+    .donate-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    .donate-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin: 30px 0;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .donate-form input,
+    .donate-form select,
+    .donate-form button {
+      padding: 10px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .donate-form button {
+      background: #2e7d32;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      transition: background 0.3s ease;
+    }
+
+    .donate-form button:hover {
+      background: #1b5e20;
+    }
+
+    .donation-contact {
+      margin-top: 40px;
+      padding: 20px;
+      background: #f1f8e9;
+      border-radius: 8px;
+    }
+
+    .donation-contact h2 {
+      color: #2e7d32;
+    }
+
+    .phone {
+      font-weight: bold;
+      color: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+  <!-- Home Button -->
+  <a href="index.html" class="home-btn">🏠 Home</a>
+
+  <header>
+    <h1>💚 Support Our Pet Shelter</h1>
+    <p>Your donation helps us rescue, feed, and care for more pets until they find their forever homes.</p>
+  </header>
+
+  <main class="donate-container">
+    <!-- About Donations -->
+    <section class="donation-info">
+      <h2>Why Donate?</h2>
+      <p>Every rupee you contribute directly supports rescued animals. From medical treatment to food and safe shelter, your kindness makes a difference.</p>
+    </section>
+
+    <!-- Impact -->
+    <section class="donation-impact">
+      <h2>How Your Donation Helps</h2>
+      <ul>
+        <li>🐶 Provides food and fresh water for dogs & cats</li>
+        <li>🏥 Covers vaccination and medical care</li>
+        <li>🐾 Supports shelter maintenance</li>
+        <li>👩‍⚕️ Helps us rescue and foster more pets</li>
+      </ul>
+    </section>
+
+    <!-- Form -->
+    <form class="donate-form">
+      <h2>Make a Donation</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" placeholder="Enter the phone number" pattern="[0-9]{10}" required>
+
+      <label for="amount">Donation Amount (₹)</label>
+      <input type="number" id="amount" placeholder="Enter amount" required>
+
+      <label for="method">Payment Method</label>
+      <select id="method" required>
+        <option value="">Select a method</option>
+        <option value="upi">UPI</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="netbanking">Net Banking</option>
+      </select>
+
+      <button type="submit">Donate Now</button>
+    </form>
+
+    <!-- Contact -->
+    <section class="donation-contact">
+      <h2>Contact Us</h2>
+      <p>Prefer donating directly? Call or WhatsApp us at:</p>
+      <p class="phone">📞 +91 98765 43210</p>
+      <div class="email-id">
+        <p>Email: <a href="mailto:help@petadoption.org">help@petadoption.org</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+.main-container{
+ font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ align-content: space-between;
+}
+.sample-1{
+    background-color: lightblue;
+    text-align: center;
+    color: white;
+}
+.sample-2{
+    background-color: rgb(200, 226, 234);
+    text-align: center;
+}
+.sample-2 a{
+     text-decoration: none;
+    display: inline-block;
+    margin-right: 50px;
+    margin-left: 50px;
+ text-align: center;     
+}
+footer{
+    
+    background-color:lightblue;
+    text-align: center;
+    margin-top: 350px;
+}

@@ -1,0 +1,82 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f5f0;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    .pet-img {
+      width: 100%;
+      height: 350px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      margin: 6px 0;
+      line-height: 1.6;
+    }
+    .info {
+      margin-bottom: 20px;
+    }
+    .section-title {
+      font-size: 18px;
+      color: #333;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+    .buttons {
+      margin-top: 25px;
+      text-align: center;
+    }
+    .buttons a button {
+      padding: 12px 22px;
+      margin: 8px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+    .adopt {
+      background: #4CAF50;
+      color: white;
+    }
+    .adopt:hover {
+      background: #2e7d32;
+    }
+    .back {
+      background: #333;
+      color: white;
+    }
+    .back:hover {
+      background: black;
+    }

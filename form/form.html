@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="sample">
+      <form action="">
+        <label for="fname">name:</label> <br />
+        <input type="text" id="fname" name="fname" /> <br />
+        <label for="age1">Age:</label> <br />
+        <input type="number" id="age1" name="age1" min="0" max="80" /> <br />
+        <label for="email1">Email</label> <br />
+        <input type="email" id="email1" name="email1" required /> <br />
+        <br />
+        <label for="addhar">uplaod aadhar document</label> <br />
+        <input type="file" name="aadhar" /> <br />
+        <br />
+        <label for="education"> choose your educational qulification:</label>
+        <br />
+        <select name="education" id="education">
+          <option value="high school">high school</option>
+          <option value="diplomo">diplomo</option>
+          <option value="bachelor">bachelor</option>
+          <option value="master">master</option>
+          <option value="phd">phd</option>
+        </select>
+        <br />
+        <br />
+        <label for="message">message</label>
+        <textarea name="message" id="message"></textarea>> <br />
+        <br />
+        <input type="checkbox" id="checkbox1" name="checkbox" required />
+        <label for="checkbox1">i agree to the terms and conditions</label>
+        <br /><br />
+        <input type="submit" submit />
+        <input type="reset" name="reset" id="" />
+      </form>
+
+      <input type="checkbox" name="categories" id="restaurants" />
+      <label for="restaurants">Restaurants</label>
+      <br /><br />
+
+      <input type="checkbox" name="categories" id="bars" />
+      <label for="bars">Bars</label>
+      <br /><br />
+
+      <input type="checkbox" name="categories" id="nightlife" />
+      <label for="nightlife">Nightlife</label>
+      <br /><br />
+
+      <input type="checkbox" name="categories" id="shopping" />
+      <label for="shopping">Shopping</label>
+    </div>
+  </body>
+</html>

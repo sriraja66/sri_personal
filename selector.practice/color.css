@@ -1,0 +1,31 @@
+h1{
+    background-color: rgb(0, 19, 128);
+    color: white;
+    text-align: center;
+}
+p{
+    color: brown;
+    font-size: 15px;
+}
+.favorite{
+    color: red;
+}
+#special{
+    background-color: yellow;
+}
+.sweet{
+    color: rgb(157, 86, 98);
+}
+#sweet1
+{
+    background-color: lightsalmon;
+}
+.trees{
+    background-color: rgb(0, 255, 68);
+
+}
+ul {
+
+     border: 2px solid red;
+     padding: 10px; 
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Tag Explanations</title>
+    <style>
+      body {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: medium;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1><strong> html tag definition </strong></h1>
+    </div>
+    <div id="tag_list">
+      <pre>
+         <a href="#atag">&lt;a&gt;</a> 
+             <a href="#divtag">&lt;div&gt;</a>
+               <a href="#idtag">id</a>
+                  <a href="#ul-ol-tag">&lt;ul&gt; &lt;ol&gt;</a>
+                    <a href="#litag">&lt;li&gt;</a> 
+                       <a href="#tabletag">&lt;table&gt;</a>
+                         <a href="#tr-th-td-tag">&lt;tr&gt; &lt;th&gt; &lt;td&gt;</a>
+                            <a href="#imgtag">&lt;img&gt;</a>
+                                <a href="#headingtag">&lt;h1&gt; to &lt;h6&gt;</a>
+                                   <a href="#dl-dt-dd-tag">&lt;dl&gt; &lt;dt&gt; &lt;dd&gt;</a>
+      </pre>
+    </div>
+
+    <!-- a tag -->
+    <div id="atag">
+      <h2>&lt;a&gt; Tag</h2>
+      <p>
+        The <code>&lt;a&gt;</code> tag is used to create hyperlinks.<br />
+        You can link to other pages, sections in the same page, or email
+        addresses.<br />
+        It requires the <code>href</code> attribute to specify the
+        destination.<br />
+        Example:
+        <code>&lt;a href="https://example.com"&gt;Visit Site&lt;/a&gt;</code
+        ><br />
+        It is one of the most commonly used tags in navigation.
+      </p>
+    </div>
+
+    <!-- div tag -->
+    <div id="divtag">
+      <h2>&lt;div&gt; Tag</h2>
+      <p>
+        The <code>&lt;div&gt;</code> tag is a container that holds other HTML
+        elements.<br />
+        It does not display anything by default but helps in grouping and
+        styling content.<br />
+        Useful for layout purposes and applying CSS.<br />
+        You can also give it an <code>id</code> or <code>class</code> for
+        styling or linking.
+      </p>
+    </div>
+
+    <div id="idtag">
+      <h2><code>id</code> Attribute</h2>
+      <p>
+        The <code> id</code> is an attribute, not a tag.<br />
+        <u
+          >It provides a unique name for an element, used in CSS, JavaScript,
+          and linking.</u
+        ><br />
+        Example: <code>&lt;div id="top"&gt;</code> and
+        <code>&lt;a href="#top"&gt;Go to Top&lt;/a&gt;</code><br />
+        No two elements should have the same <code>id</code> on a page.
+      </p>
+    </div>
+
+    <div id="ul-ol-tag">
+      <h2>&lt;ul&gt; and &lt;ol&gt; Tags</h2>
+      <p>
+        These tags are used to create lists:<br />
+        <code>&lt;ul&gt;</code> creates a bullet (unordered) list.<br />
+        <code>&lt;ol&gt;</code> creates a numbered (ordered) list.<br />
+        Both use <code>&lt;li&gt;</code> to define list items.
+      </p>
+    </div>
+
+    <div id="litag">
+      <h2>&lt;li&gt; Tag</h2>
+      <p>
+        The <code>&lt;li&gt;</code> tag stands for "List Item".<br />
+        It is used inside <code>&lt;ul&gt;</code> or
+        <code>&lt;ol&gt;</code>.<br />
+        Each <code>&lt;li&gt;</code> can contain text, links, or other HTML
+        elements.<br />
+        Example: <code>&lt;li&gt;Step 1: Wash hands&lt;/li&gt;</code>.
+      </p>
+    </div>
+
+    <div id="tabletag">
+      <h2>&lt;table&gt; Tag</h2>
+      <p>
+        The <code>&lt;table&gt;</code> tag creates a table with rows and
+        columns.<br />
+        It contains <code>&lt;tr&gt;</code> for rows,
+        <code>&lt;th&gt;</code> for headers, and <code>&lt;td&gt;</code> for
+        data cells.<br />
+        Useful for displaying structured data like schedules or results.
+      </p>
+    </div>
+
+    <div id="tr-th-td-tag">
+      <h2>&lt;tr&gt;, &lt;th&gt;, and &lt;td&gt; Tags</h2>
+      <p>
+        <code>&lt;tr&gt;</code> defines a table row.<br />
+        <code>&lt;th&gt;</code> is used for header cells (bold and centered).<br />
+        <code>&lt;td&gt;</code> is used for regular data cells.<br />
+        A row typically contains multiple <code>&lt;th&gt;</code> or
+        <code>&lt;td&gt;</code> inside a <code>&lt;tr&gt;</code>.
+      </p>
+    </div>
+
+    <div id="imgtag">
+      <h2>&lt;img&gt; Tag</h2>
+      <p>
+        The <code>&lt;img&gt;</code> tag displays images on a webpage.<br />
+        It does not have a closing tag.<br />
+        Attributes: <code>src</code> for the image URL, and <code>alt</code> for
+        alternate text.<br />
+        Example: <code>&lt;img src="photo.jpg" alt="My Photo"&gt;</code>.
+      </p>
+    </div>
+
+    <div id="headingtag">
+      <h2>&lt;h1&gt; to &lt;h6&gt; Tags</h2>
+      <p>
+        These tags define headings.<br />
+        <code>&lt;h1&gt;</code> is the largest, and <code>&lt;h6&gt;</code> is
+        the smallest.<br />
+        They help structure your content and improve SEO.<br />
+        Use headings to organize your content into sections and subsections.
+      </p>
+    </div>
+
+    <div id="dl-dt-dd-tag">
+      <h2>&lt;dl&gt;, &lt;dt&gt;, and &lt;dd&gt; Tags</h2>
+      <p>
+        These tags create a definition list.<br />
+        <code>&lt;dl&gt;</code> wraps the list.<br />
+        <code>&lt;dt&gt;</code> defines a term.<br />
+        <code>&lt;dd&gt;</code> gives the definition of that term.<br />
+        Commonly used for glossaries and FAQs.
+      </p>
+    </div>
+  </body>
+</html>

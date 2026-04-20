@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <title>All recipes</title>
+</head>
+<body> 
+    <style>
+
+    </style>
+      <header>
+        <h1>All Recipes</h1>
+        <h2>Classic Pancake Recipe</h2>
+        <video src="https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4" width="500px" height="250px" controls> <source src="movie.mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+  Your browser does not support the video tag.</video>
+      </header>
+      <aside>
+        <h2>Instructions</h2>
+        <ol type="I">
+            <li>Mix flour, sugar, and baking powder in a bowl.</li>
+            <li>In another bowl, whisk the egg, milk, and melted butter.</li>
+            <li>Pour the wet ingredients into the dry and whisk until just combined.</li>
+            <li>Heat a lightly oiled griddle and pour batter to form pancakes.</li>
+            <li>Cook until bubbles appear, then flip and cook until golden brown.</li>
+        </ol>
+        <form>
+            <h2>Submit Your Recipe</h2>
+            <label for="fname">Your Name:</label> <br>
+          <input type="text" id="fname" placeholder="Enter your name" required> <br> <br>
+          <label for="email-1"> Your Email:</label>  <br> <input type="email" name="email-1" id="email-1" required> <br> <br>
+          <label for="radio-label">Recipe Type:</label> <br>
+          <label for="radio-label">Breakfast</label>
+         <input type="radio" id="radio1"  value="Breakfast">
+        <label for="radio-label">Dinner</label> <input type="radio"  id="radio2" value="Dinner">
+      <label for="radio-label">Dessert</label>    <input type="radio"  id="radio3" value="Dess ert">
+      <label for="radio-label">Lunch</label> <input type="radio"  id="radio4" value="Lunch"> <br> <br>
+
+    <label for="dropdown" aria-placeholder="Select Cuisine">Cuisine:</label>
+    <select name="foods" id="foods">
+        <option value="Italian">Italian</option>
+        <option value="Indian">Indian</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Mexican">Mexican</option>
+        <option value="French">French</option>
+        <option value="Thai">Thai</option>
+        <option value="American">American</option>
+        <option value="Other">Other</option>
+    </select>
+    <p>Recipe Instructions: </p>
+      <textarea name="multiline" id="multiline" rows="5" cols="50" placeholder="write here"> </textarea> <br>
+     <button type="submit">Submit Recipe</button>
+     <button type="reset">reset</button> <br>
+    </form>
+      </aside>
+      <footer> 
+        <br>
+        <a href="/web-page/index.html">Back to Home</a>
+      </footer>
+</body>
+</html>
